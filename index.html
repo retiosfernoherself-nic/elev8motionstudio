@@ -97,6 +97,7 @@ p { margin: 0; }
 .hero.solo .stage { display: none; }
 .stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; }
 .stage .piece:nth-child(2) { margin-top: 36px; }
+.stage.one { grid-template-columns: minmax(0, 1fr); max-width: 400px; justify-self: center; width: 100%; }   /* only one piece so far */
 
 /* Media frames */
 .frame { position: relative; overflow: hidden; border-radius: 18px; background: var(--grey-soft); max-width: 100%; aspect-ratio: 4 / 5;
@@ -541,6 +542,7 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--line); }
   }
   document.getElementById("newest").innerHTML = W.slice(0, 2).map(function (w) { return card(w, false); }).join("");
   document.querySelector(".hero").classList.toggle("solo", W.length === 0);
+  document.getElementById("newest").classList.toggle("one", W.length === 1);
   var older = W.slice(2), box = document.getElementById("older");
   if (older.length === 1) {   // a single older piece gets the big feature layout
     var w = older[0]; box.className = "work one";

@@ -22,6 +22,14 @@
    ===================================================================== */
 
 window.WORK = [
+  {
+    id: "products-doodle",
+    title: "Full-page products doodle",
+    file: "products-doodle.jpg",
+    text: "Shakes, sweets, snacks and a menu, all on one hand-drawn page.",
+    tags: ["Page doodle", "Digital"],
+    alt: "Colourful hand-drawn doodle page of a berry shake, lollipop, cookies, soda, a menu and more"
+  },
   /* EXAMPLE, copy this:
   {
     title: "Bakery products doodle",
@@ -42,6 +50,20 @@ window.WORK = [
    ===================================================================== */
 
 window.PROCESS = [
+  {
+    title: "Drawing a full-page products doodle",
+    file: "doodle-timelapse.mp4",
+    poster: "doodle-timelapse.jpg",
+    kicker: "Screen recording · sped up to 30 seconds",
+    steps: [
+      ["Sketch.", "The whole page roughed out in pencil lines."],
+      ["Colour blobs.", "Colours dabbed over the sketch to plan the palette."],
+      ["Inking.", "Every shape traced in clean, bold black lines."],
+      ["Colouring.", "Flat colour fills, and the page comes to life."]
+    ],
+    seeIn: "products-doodle",
+    alt: "Sped-up screen recording of a full-page doodle being sketched, inked and coloured by hand"
+  },
   /* EXAMPLE, copy this:
   {
     title: "Drawing a cupcake character",
