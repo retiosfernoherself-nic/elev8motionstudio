@@ -54,8 +54,7 @@ window.PROCESS = [
     title: "Drawing a full-page products doodle",
     file: "doodle-timelapse.mp4",
     poster: "doodle-timelapse.jpg",
-    sound: true,
-    kicker: "Screen recording · sped up to 30 seconds · with sound",
+    kicker: "Screen recording · sped up to 30 seconds",
     steps: [
       ["Sketch.", "The whole page roughed out in pencil lines."],
       ["Colour blobs.", "Colours dabbed over the sketch to plan the palette."],
