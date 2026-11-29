@@ -201,8 +201,6 @@ section { padding-block: 60px; border-top: 1px solid var(--line); }
   background: linear-gradient(135deg, #ffd3e4, #fff2c2 45%, #cdeedd 75%, #dccdff); box-shadow: 0 4px 10px rgba(185, 163, 239, .3); }
 .quote strong { color: var(--rose); }
 .pack.mixed::before { background: linear-gradient(90deg, #cdeedd, #fff2c2 25%, #ffc6dc 50%, #dccdff 75%, #cfe6ff); }
-.pick-note { font-weight: 600; color: var(--grey); font-size: 15px; }
-.pick-note strong { color: var(--ink); }
 @media (max-width: 1180px) and (min-width: 961px) { .packages { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pack.mixed { grid-column: 1 / -1; } }
 
 /* Enquiry form: contact details, then the package (and season), then what they love */
@@ -369,7 +367,6 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--line); }
           <li><span class="qty">1</span>Animated character drawn from your best-seller</li>
           <li><span class="qty">1</span>Sticker of your character</li>
         </ul>
-        <p class="pick-note">Love it? The <strong>£89 comes off the Character Kit</strong> if you upgrade within a month.</p>
         <p class="digital">All designs are digital</p>
         <p class="quote">Start with a quick <strong>consult call</strong>, then pay when you book.</p>
         <a class="btn primary choose" href="#enquire" data-choose="Mascot">Choose this package</a>
@@ -382,7 +379,7 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--line); }
         </div>
         <ul class="incl">
           <li><span class="qty">6</span>Animated characters drawn from your products</li>
-          <li><span class="qty">6</span>Stickers of your characters</li>
+          <li><span class="qty">6</span>Stickers of your products</li>
           <li><span class="qty">1</span>Logo doodle: your name or logo with doodles around it or inside the letters</li>
         </ul>
         <p class="digital">All designs are digital</p>
@@ -397,10 +394,9 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--line); }
         </div>
         <ul class="incl">
           <li><span class="qty">6</span>Animated characters from your product selection, in seasonal wear</li>
-          <li><span class="qty">6</span>Seasonal stickers of your characters</li>
+          <li><span class="qty">6</span>Seasonal stickers</li>
           <li><span class="qty">1</span>Logo doodle in your season’s theme</li>
         </ul>
-        <p class="pick-note">Or book <strong>4 seasons a year for £650</strong>.</p>
         <p class="digital">All designs are digital</p>
         <p class="quote">Start with a quick <strong>consult call</strong>, then a 50% deposit secures your booking.</p>
         <a class="btn primary choose" href="#enquire" data-choose="Season Drop">Choose this package</a>
@@ -448,8 +444,8 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--line); }
             <fieldset class="field full" id="pkg-field"><legend>Which package are you interested in?</legend>
               <div class="choices">
                 <label class="choice"><input type="radio" name="package" value="Mascot"><b>Mascot · £89</b><span>One animated character from your best-seller, plus its sticker</span></label>
-                <label class="choice"><input type="radio" name="package" value="Character Kit"><b>Character Kit · £320</b><span>6 animated characters, 6 stickers and a logo doodle</span></label>
-                <label class="choice"><input type="radio" name="package" value="Season Drop"><b>Season Drop · £199</b><span>6 animated characters from your products in seasonal wear, 6 seasonal stickers and a seasonal logo doodle (4 seasons for £650)</span></label>
+                <label class="choice"><input type="radio" name="package" value="Character Kit"><b>Character Kit · £320</b><span>6 animated characters, 6 stickers of your products and a logo doodle</span></label>
+                <label class="choice"><input type="radio" name="package" value="Season Drop"><b>Season Drop · £199</b><span>6 animated characters from your products in seasonal wear, 6 seasonal stickers and a seasonal logo doodle</span></label>
                 <label class="choice"><input type="radio" name="package" value="Not sure yet"><b>Not sure yet</b><span>We'll help you choose on the call</span></label>
               </div>
               <span class="err">Please choose a package, or "Not sure yet".</span></fieldset>
