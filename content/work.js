@@ -22,6 +22,15 @@
 
 window.WORK = [
   {
+    id: "watermelon-wave",
+    title: "Watermelon character",
+    file: "watermelon-wave.mp4",
+    poster: "watermelon-wave.jpg",
+    text: "A hand-painted watermelon slice that peeks in, spots you, and walks over waving.",
+    tags: ["Animated character", "Digital"],
+    alt: "Animated hand-painted watermelon slice peeking in from the side, then walking into the middle and waving"
+  },
+  {
     id: "cupcake-wink",
     title: "Cupcake character",
     file: "cupcake-wink.mp4",
