@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* Layout: soft light-pink page with a pastel rainbow glow in the corners; condensed menu-board headings in
-   charcoal grey with soft shadows; work shown at real Instagram size; services listed like menu items. */
+   charcoal grey with soft shadows; services listed like menu items. */
 :root {
   --paper: #fdf2f5;
   --surface: #ffffff;
@@ -305,7 +305,7 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--line); }
 <div class="aura" aria-hidden="true"></div>
 <div class="banner"><span class="logo" role="img" aria-label="Elev8 Motion Studio logo"></span></div>
 <div class="wrap">
-  <header class="hero">
+  <header class="hero solo">
     <div>
       <p class="kicker">Hand-drawn doodles &amp; characters for every kind of business</p>
       <h1>Elev8<br><span class="accent">Motion Studio</span></h1>
@@ -317,14 +317,11 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--line); }
       </div>
       <span class="human"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14.2s-5.6-3.4-5.6-7.3A3.1 3.1 0 0 1 8 5a3.1 3.1 0 0 1 5.6 1.9c0 3.9-5.6 7.3-5.6 7.3z"/></svg>Made by a human · drawn by hand</span>
     </div>
-    <!-- Newest work: the first two pieces in content/work.js. Older pieces move to "Our work" by themselves. -->
-    <div class="stage" id="newest" aria-label="Our newest work"></div>
   </header>
 
   <section id="work" hidden>
     <div class="head">
       <h2>Our work</h2>
-      <p>Every piece is built at its real Instagram size, so nothing gets cropped when it lands in someone's feed.</p>
     </div>
     <div class="work" id="older"></div>
   </section>
@@ -516,10 +513,7 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--line); }
     return '<article class="piece"' + (w.id ? ' id="' + esc(w.id) + '"' : "") + '><div class="frame">' + media(w, lazy) + '</div>' +
       '<h3>' + esc(w.title) + '</h3>' + (w.text ? '<p>' + esc(w.text) + '</p>' : "") + tags(w) + '</article>';
   }
-  document.getElementById("newest").innerHTML = W.slice(0, 2).map(function (w) { return card(w, false); }).join("");
-  document.querySelector(".hero").classList.toggle("solo", W.length === 0);
-  document.getElementById("newest").classList.toggle("one", W.length === 1);
-  var older = W.slice(2), box = document.getElementById("older");
+  var older = W.slice(), box = document.getElementById("older");   // every piece lives in "Our work", newest first
   if (older.length === 1) {   // a single older piece gets the big feature layout
     var w = older[0]; box.className = "work one";
     box.innerHTML = '<article class="piece"' + (w.id ? ' id="' + esc(w.id) + '"' : "") + '><div class="frame">' + media(w, true) + '</div></article>' +

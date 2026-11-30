@@ -9,9 +9,8 @@
         closing }.
      3. Commit the change on GitHub (see the guide).
 
-   The first two pieces show at the top of the site. Everything below
-   them moves to "Our work" by itself, so the newest always goes first.
-   While the list is empty, the top of the site shows just the text.
+   Every piece shows in "Our work", newest first. While the list is
+   empty, that section hides itself.
 
    file    : the file name in the media folder (.jpg .png .mp4 .webm)
    poster  : for videos, a still image shown before it is tapped
