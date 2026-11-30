@@ -23,6 +23,15 @@
 
 window.WORK = [
   {
+    id: "cappuccino-waving",
+    title: "Cappuccino character",
+    file: "cappuccino-waving.mp4",
+    poster: "cappuccino-waving.jpg",
+    text: "A hand-drawn cappuccino brought to life: a happy face, a little wave and a blink.",
+    tags: ["Animated character", "Digital"],
+    alt: "Animated hand-drawn cappuccino character with a straw and foam, smiling, blinking and waving"
+  },
+  {
     id: "products-doodle",
     title: "Full-page products doodle",
     file: "products-doodle.jpg",
