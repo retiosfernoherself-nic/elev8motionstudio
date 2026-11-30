@@ -23,6 +23,15 @@
 
 window.WORK = [
   {
+    id: "cupcake-wink",
+    title: "Cupcake character",
+    file: "cupcake-wink.mp4",
+    poster: "cupcake-wink.jpg",
+    text: "A hand-painted cherry cupcake with a cheeky wink and a thumbs-up.",
+    tags: ["Animated character", "Digital"],
+    alt: "Animated hand-painted chocolate cupcake with a cherry on top, smiling, winking and giving a thumbs-up"
+  },
+  {
     id: "cappuccino-waving",
     title: "Cappuccino character",
     file: "cappuccino-waving.mp4",
