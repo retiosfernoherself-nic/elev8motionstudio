@@ -52,7 +52,7 @@ window.WORK = [
     id: "products-doodle",
     title: "Full-page products doodle",
     file: "products-doodle.jpg",
-    text: "Shakes, sweets, snacks and a menu, all on one hand-drawn page.",
+    text: "Shakes, sweets, snacks and a menu, all on one hand-drawn page. Full-page doodles also print beautifully on wrapping paper, gift boxes and packaging.",
     tags: ["Page doodle", "Digital"],
     alt: "Colourful hand-drawn doodle page of a berry shake, lollipop, cookies, soda, a menu and more"
   },
